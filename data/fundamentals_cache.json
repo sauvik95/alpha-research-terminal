@@ -6036,15 +6036,15 @@
     }
   },
   "OKTA": {
-    "updated_at": "2026-11-19T02:45:03.616576+00:00",
+    "updated_at": "2026-12-03T21:08:15.629693+00:00",
     "values": {
       "shortName": "Okta, Inc.",
       "currency": "USD",
-      "revenueGrowth": 0.106,
-      "earningsGrowth": 0.757,
-      "returnOnEquity": 0.04313,
-      "forwardPE": 44.677666,
-      "debtToEquity": 0.76
+      "revenueGrowth": 0.124,
+      "earningsGrowth": 1.792,
+      "returnOnEquity": 0.05355,
+      "forwardPE": 53.028034,
+      "debtToEquity": 0.721
     }
   }
 }
